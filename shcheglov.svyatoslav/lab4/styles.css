@@ -146,14 +146,14 @@ button:hover {
 }
 
 .message {
-    color: #276738;
-    font-weight: bold;
+  color: #276738;
+  font-weight: bold;
 }
 
 .statistics-output {
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-    line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
 }
 
 .empty {
